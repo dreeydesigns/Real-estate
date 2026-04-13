@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Developments - Ardhi Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/ard-root.css" />
+  <link rel="stylesheet" href="css/ard-layout.css" />
+  <link rel="stylesheet" href="css/ard-components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body class="is-loading">
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">ARDHI</a>
+      <div class="nav-links">
+        <a href="listings.html">Browse Properties</a>
+        <a href="land.html">Buy Land</a>
+        <a href="sell.html">Sell / List</a>
+        <a class="active" href="developments.html">New Developments</a>
+        <a href="about.html">About</a>
+        <div class="nav-cta">
+          <a class="btn btn-primary btn-small" href="listings.html">Search Properties</a>
+        </div>
+      </div>
+      <button class="nav-toggle" data-nav-toggle aria-label="Open menu">Menu</button>
+    </div>
+  </nav>
+
+  <div class="nav-overlay" data-nav-overlay>
+    <ul>
+      <li><a href="listings.html">Browse Properties</a></li>
+      <li><a href="land.html">Buy Land</a></li>
+      <li><a href="sell.html">Sell / List</a></li>
+      <li><a href="developments.html">New Developments</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <header class="page-hero hero-developments">
+    <div class="container hero-content">
+      <h1 class="hero-title">Off-Plan Developments. Verified.</h1>
+      <p class="hero-sub">Ardhi lists only developers with a proven track record and documented delivery timelines.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="listings.html">Browse Listings</a>
+        <a class="btn btn-outline" href="#offplan">How It Works</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="featured" class="section">
+      <div class="container reveal">
+        <h2>Featured Developments</h2>
+        <div class="grid grid-2">
+          <article class="card">
+            <div class="card-img">
+              <span class="title-badge badge-verified">Verified Developer</span>
+              <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/900x700/?nairobi%20apartment%20building&sig=61" alt="Kilimani Heights" />
+            </div>
+            <div class="card-body">
+              <div class="card-title">Kilimani Heights</div>
+              <p>Developer: Meru Capital</p>
+              <p>Location: Kilimani, Nairobi</p>
+              <p>Unit Range: 1-4 BR</p>
+              <p>Price From: KES 9.8M</p>
+              <p>Completion: Q4 2027</p>
+              <p>Units Remaining: 22</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <span class="title-badge badge-verified">Verified Developer</span>
+              <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/900x700/?luxury%20apartments%20nairobi&sig=62" alt="Runda Crest" />
+            </div>
+            <div class="card-body">
+              <div class="card-title">Runda Crest Residences</div>
+              <p>Developer: Northline Group</p>
+              <p>Location: Runda, Nairobi</p>
+              <p>Unit Range: 3-5 BR</p>
+              <p>Price From: KES 28M</p>
+              <p>Completion: Q2 2028</p>
+              <p>Units Remaining: 14</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <span class="title-badge badge-verified">Verified Developer</span>
+              <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/900x700/?nairobi%20mixed%20use&sig=63" alt="Upperhill Exchange" />
+            </div>
+            <div class="card-body">
+              <div class="card-title">Upperhill Exchange</div>
+              <p>Developer: Axis Holdings</p>
+              <p>Location: Upperhill, Nairobi</p>
+              <p>Unit Range: Office / Retail</p>
+              <p>Price From: KES 40M</p>
+              <p>Completion: Q1 2027</p>
+              <p>Units Remaining: 8</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <span class="title-badge badge-verified">Verified Developer</span>
+              <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/900x700/?nairobi%20residential%20tower&sig=64" alt="Westlands Quarter" />
+            </div>
+            <div class="card-body">
+              <div class="card-title">Westlands Quarter</div>
+              <p>Developer: Lavington Build Co.</p>
+              <p>Location: Westlands, Nairobi</p>
+              <p>Unit Range: 2-3 BR</p>
+              <p>Price From: KES 16M</p>
+              <p>Completion: Q3 2026</p>
+              <p>Units Remaining: 31</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="offplan" class="section section--tight">
+      <div class="container reveal">
+        <h2>How Off-Plan Works</h2>
+        <div class="grid grid-5">
+          <div class="info-card">
+            <div class="section-kicker">Step 1</div>
+            <h3>Reserve Unit</h3>
+            <p>Confirm the unit and reservation terms.</p>
+          </div>
+          <div class="info-card">
+            <div class="section-kicker">Step 2</div>
+            <h3>Pay Deposit</h3>
+            <p>Deposit terms are documented in advance.</p>
+          </div>
+          <div class="info-card">
+            <div class="section-kicker">Step 3</div>
+            <h3>Construction Updates</h3>
+            <p>Track progress with scheduled reports.</p>
+          </div>
+          <div class="info-card">
+            <div class="section-kicker">Step 4</div>
+            <h3>Handover</h3>
+            <p>Final inspection and unit handover.</p>
+          </div>
+          <div class="info-card">
+            <div class="section-kicker">Step 5</div>
+            <h3>Title Transfer</h3>
+            <p>Conveyancing and title registration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">ARDHI</div>
+        <p class="text-light">Kenya's most trusted platform for verified residential and commercial property.</p>
+      </div>
+      <div>
+        <div class="section-kicker">Navigate</div>
+        <p><a href="listings.html">Browse Properties</a></p>
+        <p><a href="land.html">Buy Land</a></p>
+        <p><a href="sell.html">Sell / List</a></p>
+        <p><a href="developments.html">Developments</a></p>
+        <p><a href="about.html">About</a></p>
+      </div>
+      <div>
+        <div class="section-kicker">Contact</div>
+        <p>info@ardhikenya.co.ke</p>
+        <p>+254 700 000 000</p>
+        <p>Upperhill, Nairobi</p>
+        <p class="caption">Mon - Sat: 9:00 - 18:00</p>
+      </div>
+      <div>
+        <div class="section-kicker">Legal</div>
+        <p><a href="contact.html">Contact</a></p>
+        <p><a href="#">Privacy</a></p>
+        <p><a href="#">Terms</a></p>
+        <p class="caption">ARDHI Kenya Property - 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/ard-nav.js"></script>
+  <script src="js/ard-reveal.js"></script>
+</body>
+</html>

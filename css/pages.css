@@ -1,0 +1,352 @@
+/* Page-specific styles and utilities */
+.hero-landing {
+  background-image: url('https://source.unsplash.com/1600x900/?modern%20kenya%20house%20exterior&sig=1');
+}
+
+.hero-listings {
+  background-image: url('https://source.unsplash.com/1600x900/?nairobi%20residential%20luxury&sig=11');
+}
+
+.hero-property {
+  background-image: url('https://source.unsplash.com/1600x900/?african%20house%20architecture%20garden&sig=12');
+}
+
+.hero-land {
+  background-image: url('https://source.unsplash.com/1600x900/?kenya%20landscape%20red%20soil&sig=13');
+}
+
+.hero-sell {
+  background-image: url('https://source.unsplash.com/1600x900/?nairobi%20modern%20home%20exterior&sig=14');
+}
+
+.hero-developments {
+  background-image: url('https://source.unsplash.com/1600x900/?nairobi%20apartment%20building&sig=15');
+}
+
+.hero-about {
+  background-image: url('https://source.unsplash.com/1600x900/?nairobi%20skyline%20dusk&sig=16');
+}
+
+.hero-contact {
+  background-image: url('https://source.unsplash.com/1600x900/?kenya%20office%20interior&sig=17');
+}
+
+.hero-blog {
+  background-image: url('https://source.unsplash.com/1600x900/?kenya%20architecture%20detail&sig=18');
+}
+
+.page-header {
+  padding: var(--sp-6) 0 var(--sp-4);
+}
+
+.page-header p {
+  max-width: 640px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+}
+
+.scroll-indicator {
+  margin-top: var(--sp-6);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 13px;
+}
+
+.entry-card {
+  background: var(--ard-black);
+  color: var(--ard-white);
+  border-radius: var(--r-md);
+  padding: var(--sp-5);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  gap: var(--sp-3);
+  min-height: 220px;
+}
+
+.entry-card h3 {
+  color: var(--ard-white);
+}
+
+.entry-card p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.entry-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ard-bronze);
+  font-size: 20px;
+}
+
+.entry-link {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ard-bronze);
+}
+
+.footer-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  flex-wrap: wrap;
+}
+
+.footer-cta-title {
+  font-family: var(--font-display);
+  font-size: 48px;
+  color: var(--ard-white);
+}
+
+.footer-cta-meta {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-cta-actions {
+  display: flex;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+}
+
+.info-card {
+  border: 1px solid var(--ard-sand);
+  border-radius: var(--r-md);
+  padding: var(--sp-4);
+  background: var(--ard-ivory);
+}
+
+.timeline {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.timeline-item {
+  display: grid;
+  gap: var(--sp-2);
+  padding-left: var(--sp-4);
+  border-left: 2px solid var(--ard-sand);
+}
+
+.gallery {
+  display: grid;
+  gap: var(--sp-3);
+}
+
+.gallery-main {
+  border-radius: var(--r-md);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.gallery-thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-2);
+}
+
+.gallery-thumbs img {
+  border-radius: var(--r-sm);
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.gallery-thumbs img.is-active {
+  border-color: var(--ard-bronze);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 13, 20, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--t-base);
+  z-index: 1002;
+}
+
+.lightbox.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lightbox img {
+  max-width: 90vw;
+  max-height: 80vh;
+  border-radius: var(--r-md);
+}
+
+.lightbox button {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: var(--ard-white);
+  padding: 8px 12px;
+  border-radius: var(--r-sm);
+}
+
+.map-frame {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  border-radius: var(--r-md);
+}
+
+.sticky-sidebar {
+  position: sticky;
+  top: 120px;
+  align-self: start;
+}
+
+.mobile-cta {
+  display: none;
+}
+
+.property-layout {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: var(--sp-5);
+}
+
+.property-header {
+  display: grid;
+  gap: var(--sp-2);
+  padding-bottom: var(--sp-3);
+  border-bottom: 1px solid var(--ard-sand);
+}
+
+.property-name {
+  font-family: var(--font-display);
+  font-size: 40px;
+  color: var(--ard-black);
+  margin: 0;
+}
+
+.property-address {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--ard-grey);
+  font-size: 14px;
+}
+
+.badge-inline {
+  position: static;
+  display: inline-flex;
+}
+
+.property-price {
+  font-family: var(--font-data);
+  font-size: 36px;
+  color: var(--ard-bronze);
+}
+
+.property-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  font-size: 14px;
+  color: var(--ard-grey);
+}
+
+.cta-stack {
+  display: grid;
+  gap: var(--sp-3);
+  margin-top: var(--sp-4);
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--sp-3);
+}
+
+.spec-table th,
+.spec-table td {
+  text-align: left;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--ard-sand);
+}
+
+.spec-table th {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ard-grey);
+  font-weight: 500;
+}
+
+.spec-table td {
+  font-family: var(--font-data);
+  font-size: 16px;
+  color: var(--ard-black);
+}
+
+.details-box {
+  border: 1px solid var(--ard-sand);
+  border-radius: var(--r-md);
+  padding: var(--sp-4);
+  background: var(--ard-ivory);
+}
+
+.details-box summary {
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.details-box summary::marker {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .gallery-thumbs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .property-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-cta-title {
+    font-size: 36px;
+  }
+
+  .gallery-thumbs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mobile-cta {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--ard-ivory);
+    border-top: 1px solid var(--ard-sand);
+    padding: var(--sp-3);
+    z-index: 1000;
+    justify-content: space-between;
+    gap: var(--sp-3);
+  }
+}

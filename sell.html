@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>List Your Property - Ardhi Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/ard-root.css" />
+  <link rel="stylesheet" href="css/ard-layout.css" />
+  <link rel="stylesheet" href="css/ard-components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body class="is-loading">
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">ARDHI</a>
+      <div class="nav-links">
+        <a href="listings.html">Browse Properties</a>
+        <a href="land.html">Buy Land</a>
+        <a class="active" href="sell.html">Sell / List</a>
+        <a href="developments.html">New Developments</a>
+        <a href="about.html">About</a>
+        <div class="nav-cta">
+          <a class="btn btn-primary btn-small" href="listings.html">Search Properties</a>
+        </div>
+      </div>
+      <button class="nav-toggle" data-nav-toggle aria-label="Open menu">Menu</button>
+    </div>
+  </nav>
+
+  <div class="nav-overlay" data-nav-overlay>
+    <ul>
+      <li><a href="listings.html">Browse Properties</a></li>
+      <li><a href="land.html">Buy Land</a></li>
+      <li><a href="sell.html">Sell / List</a></li>
+      <li><a href="developments.html">New Developments</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <header class="page-hero hero-sell">
+    <div class="container hero-content">
+      <h1 class="hero-title">Your Property Is Worth More When the Title Is Clean.</h1>
+      <p class="hero-sub">We list only verified properties. Buyers arrive informed, ready, and serious.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#listing-form">List My Property</a>
+        <a class="btn btn-outline" href="#how-listing-works">How It Works</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container reveal">
+        <h2>Why List With Ardhi</h2>
+        <div class="grid grid-2">
+          <div class="card">
+            <div class="card-body">
+              <h3>Verified Buyers Only</h3>
+              <p>Your listing is seen by serious, qualified buyers.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h3>Full Marketing Package</h3>
+              <p>Professional photography, positioning, and listing presentation.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h3>No Fee Until Sold</h3>
+              <p>Ardhi earns when the transaction begins with clarity.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h3>Professional Photography</h3>
+              <p>Every listing meets the Ardhi visual standard.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-listing-works" class="section section--tight">
+      <div class="container reveal">
+        <h2>How Listing Works</h2>
+        <div class="grid grid-4">
+          <div class="info-card">
+            <div class="section-kicker">Step 1</div>
+            <h3>Submit Details</h3>
+            <p>Provide the property information and title status.</p>
+          </div>
+          <div class="info-card">
+            <div class="section-kicker">Step 2</div>
+            <h3>Ardhi Verification</h3>
+            <p>We confirm ownership, inspect the site, and review the title.</p>
+          </div>
+          <div class="info-card">
+            <div class="section-kicker">Step 3</div>
+            <h3>Photography and Listing</h3>
+            <p>We capture the property and publish the verified listing.</p>
+          </div>
+          <div class="info-card">
+            <div class="section-kicker">Step 4</div>
+            <h3>Buyer Introductions</h3>
+            <p>Qualified buyers are introduced with full context.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="listing-form" class="section">
+      <div class="container reveal">
+        <h2>Listing Form</h2>
+        <form class="form-grid">
+          <div class="form-field">
+            <label for="propertyType">Property Type</label>
+            <select id="propertyType">
+              <option>House</option>
+              <option>Apartment</option>
+              <option>Serviced Land</option>
+              <option>Commercial</option>
+              <option>Development</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="propertyLocation">Location</label>
+            <input id="propertyLocation" type="text" placeholder="Area or town" />
+          </div>
+          <div class="form-field">
+            <label for="priceExpectation">Price Expectation (KES)</label>
+            <input id="priceExpectation" type="text" placeholder="KES" />
+          </div>
+          <div class="form-field">
+            <label for="titleType">Title Type</label>
+            <select id="titleType">
+              <option>Freehold</option>
+              <option>Leasehold</option>
+              <option>Under Review</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="description">Description</label>
+            <textarea id="description" placeholder="Property summary"></textarea>
+          </div>
+          <div class="form-field">
+            <label for="contact">Contact</label>
+            <input id="contact" type="text" placeholder="Phone or email" />
+          </div>
+          <button class="btn btn-primary btn-full" type="submit">List My Property</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">ARDHI</div>
+        <p class="text-light">Kenya's most trusted platform for verified residential and commercial property.</p>
+      </div>
+      <div>
+        <div class="section-kicker">Navigate</div>
+        <p><a href="listings.html">Browse Properties</a></p>
+        <p><a href="land.html">Buy Land</a></p>
+        <p><a href="sell.html">Sell / List</a></p>
+        <p><a href="developments.html">Developments</a></p>
+        <p><a href="about.html">About</a></p>
+      </div>
+      <div>
+        <div class="section-kicker">Contact</div>
+        <p>info@ardhikenya.co.ke</p>
+        <p>+254 700 000 000</p>
+        <p>Upperhill, Nairobi</p>
+        <p class="caption">Mon - Sat: 9:00 - 18:00</p>
+      </div>
+      <div>
+        <div class="section-kicker">Legal</div>
+        <p><a href="contact.html">Contact</a></p>
+        <p><a href="#">Privacy</a></p>
+        <p><a href="#">Terms</a></p>
+        <p class="caption">ARDHI Kenya Property - 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/ard-nav.js"></script>
+  <script src="js/ard-reveal.js"></script>
+</body>
+</html>

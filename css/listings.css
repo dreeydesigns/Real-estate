@@ -1,0 +1,152 @@
+/* Listings page specific */
+.listings-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--sp-5);
+}
+
+.filter-panel {
+  position: sticky;
+  top: 120px;
+  align-self: start;
+  background: var(--ard-ivory);
+  border: 1px solid var(--ard-sand);
+  border-radius: var(--r-md);
+  padding: var(--sp-4);
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.filter-section h4 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ard-grey);
+  margin: 0 0 var(--sp-2) 0;
+}
+
+.filter-section label {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: 14px;
+  color: var(--ard-charcoal);
+  margin-bottom: var(--sp-2);
+}
+
+.filter-section input[type='checkbox'] {
+  accent-color: var(--ard-bronze);
+}
+
+.filter-actions {
+  margin-top: var(--sp-3);
+}
+
+.filter-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.listings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--ard-sand);
+  border-radius: var(--r-md);
+  background: var(--ard-ivory);
+  position: sticky;
+  top: 120px;
+  z-index: 5;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ard-grey);
+}
+
+.sort-select {
+  border: 1px solid var(--ard-sand);
+  background: var(--ard-white);
+  border-radius: var(--r-sm);
+  height: 40px;
+  padding: 0 var(--sp-3);
+  font-size: 14px;
+  color: var(--ard-charcoal);
+}
+
+.listings-header .count {
+  font-family: var(--font-data);
+  color: var(--ard-black);
+}
+
+.listings-grid {
+  display: grid;
+  gap: var(--sp-4);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: var(--sp-4);
+}
+
+.listings-tools {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.listings-grid .card {
+  height: 100%;
+}
+
+.filter-drawer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 13, 20, 0.7);
+  z-index: 1001;
+}
+
+.filter-drawer .filter-panel {
+  width: 85%;
+  max-width: 360px;
+  height: 100%;
+  border-radius: 0;
+}
+
+.filter-toggle {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .listings-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .listings-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-panel {
+    display: none;
+  }
+
+  .filter-toggle {
+    display: inline-flex;
+  }
+
+  .listings-header {
+    position: static;
+  }
+
+  .listings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-drawer.open {
+    display: block;
+  }
+}

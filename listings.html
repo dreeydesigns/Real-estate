@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Browse Properties - Ardhi Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/ard-root.css" />
+  <link rel="stylesheet" href="css/ard-layout.css" />
+  <link rel="stylesheet" href="css/ard-components.css" />
+  <link rel="stylesheet" href="css/listings.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body class="is-loading">
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">ARDHI</a>
+      <div class="nav-links">
+        <a class="active" href="listings.html">Browse Properties</a>
+        <a href="land.html">Buy Land</a>
+        <a href="sell.html">Sell / List</a>
+        <a href="developments.html">New Developments</a>
+        <a href="about.html">About</a>
+        <div class="nav-cta">
+          <a class="btn btn-primary btn-small" href="listings.html">Search Properties</a>
+        </div>
+      </div>
+      <button class="nav-toggle" data-nav-toggle aria-label="Open menu">Menu</button>
+    </div>
+  </nav>
+
+  <div class="nav-overlay" data-nav-overlay>
+    <ul>
+      <li><a href="listings.html">Browse Properties</a></li>
+      <li><a href="land.html">Buy Land</a></li>
+      <li><a href="sell.html">Sell / List</a></li>
+      <li><a href="developments.html">New Developments</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <section class="page-header">
+      <div class="container reveal">
+        <div class="section-kicker">Browse Listings</div>
+        <h1>Find Your Property.</h1>
+        <p>A curated selection of residential houses, serviced land, and commercial property across Kenya's premier locations.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container listings-layout">
+        <aside class="filter-panel">
+          <div class="filter-section">
+            <h4>Property Type</h4>
+            <label><input type="checkbox" name="type" value="house" /> Houses</label>
+            <label><input type="checkbox" name="type" value="apartment" /> Apartments</label>
+            <label><input type="checkbox" name="type" value="land" /> Serviced Land</label>
+            <label><input type="checkbox" name="type" value="commercial" /> Commercial</label>
+          </div>
+
+          <div class="filter-section">
+            <h4>Location</h4>
+            <label><input type="checkbox" name="location" value="karen" /> Karen</label>
+            <label><input type="checkbox" name="location" value="runda" /> Runda</label>
+            <label><input type="checkbox" name="location" value="kilimani" /> Kilimani</label>
+            <label><input type="checkbox" name="location" value="syokimau" /> Syokimau</label>
+            <label><input type="checkbox" name="location" value="westlands" /> Westlands</label>
+            <label><input type="checkbox" name="location" value="kitengela" /> Kitengela</label>
+          </div>
+
+          <div class="filter-section">
+            <h4>Price (KES)</h4>
+            <label><input type="radio" name="price" value="any" checked /> Any</label>
+            <label><input type="radio" name="price" value="0-5000000" /> Under 5M</label>
+            <label><input type="radio" name="price" value="5000000-20000000" /> 5M - 20M</label>
+            <label><input type="radio" name="price" value="20000000-80000000" /> 20M - 80M</label>
+            <label><input type="radio" name="price" value="80000000-500000000" /> 80M +</label>
+          </div>
+
+          <div class="filter-section">
+            <h4>Bedrooms</h4>
+            <label><input type="checkbox" name="beds" value="2" /> 2</label>
+            <label><input type="checkbox" name="beds" value="3" /> 3</label>
+            <label><input type="checkbox" name="beds" value="4" /> 4</label>
+            <label><input type="checkbox" name="beds" value="5" /> 5+</label>
+          </div>
+
+          <div class="filter-section">
+            <h4>Title Type</h4>
+            <label><input type="checkbox" name="title" value="freehold" /> Freehold</label>
+            <label><input type="checkbox" name="title" value="leasehold" /> Leasehold</label>
+          </div>
+
+          <div class="filter-section">
+            <h4>Listing Status</h4>
+            <label><input type="checkbox" name="status" value="new" /> New</label>
+            <label><input type="checkbox" name="status" value="reduced" /> Price Reduced</label>
+            <label><input type="checkbox" name="status" value="verified" /> Verified</label>
+          </div>
+
+          <div class="filter-actions">
+            <button class="btn btn-outline btn-full" type="button" data-clear-filters>Clear Filters</button>
+          </div>
+        </aside>
+
+        <div>
+          <div class="listings-header">
+            <div>
+              <div class="breadcrumb">Home > Browse Properties</div>
+              <div class="count data-text" data-results-count>0 properties found</div>
+            </div>
+            <div class="listings-tools">
+              <button class="btn btn-outline btn-small filter-toggle" type="button" data-filter-toggle>Filters</button>
+              <select class="sort-select" data-sort aria-label="Sort listings">
+                <option value="newest">Newest</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="price-asc">Price: Low to High</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="listings-grid" data-listings-grid>
+            <article class="card" data-card data-type="house" data-location="runda" data-title="freehold" data-status="verified" data-beds="4" data-price="120000000" data-new="20260410">
+              <div class="card-img">
+                <span class="title-badge badge-verified">Title Verified</span>
+                <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/800x600/?nairobi%20residential%20luxury&sig=21" alt="Runda garden residence" />
+              </div>
+              <div class="card-body">
+                <div class="card-title">Runda Garden Residence</div>
+                <div class="card-price">KES 120,000,000</div>
+                <div class="card-spec"><span>4 Bed</span><span>4 Bath</span><span>0.5 Acre</span><span>Runda</span></div>
+                <a class="btn btn-outline btn-full" href="property.html" target="_blank" rel="noopener">View Property</a>
+              </div>
+            </article>
+
+            <article class="card" data-card data-type="apartment" data-location="kilimani" data-title="leasehold" data-status="new" data-beds="3" data-price="18500000" data-new="20260412">
+              <div class="card-img">
+                <span class="title-badge badge-verified">Title Verified</span>
+                <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/800x600/?nairobi%20apartment%20luxury&sig=22" alt="Kilimani executive apartment" />
+              </div>
+              <div class="card-body">
+                <div class="card-title">Kilimani Executive Apartment</div>
+                <div class="card-price">KES 18,500,000</div>
+                <div class="card-spec"><span>3 Bed</span><span>3 Bath</span><span>1,850 Sqft</span><span>Kilimani</span></div>
+                <a class="btn btn-outline btn-full" href="property.html" target="_blank" rel="noopener">View Property</a>
+              </div>
+            </article>
+
+            <article class="card" data-card data-type="land" data-location="syokimau" data-title="freehold" data-status="verified" data-beds="0" data-price="4200000" data-new="20260401">
+              <div class="card-img">
+                <span class="title-badge badge-verified">Title Verified</span>
+                <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/800x600/?kenya%20land%20plot&sig=23" alt="Syokimau serviced plot" />
+              </div>
+              <div class="card-body">
+                <div class="card-title">Syokimau Serviced Plot</div>
+                <div class="card-price">KES 4,200,000</div>
+                <div class="card-spec"><span>0.25 Acre</span><span>Road Access</span><span>Syokimau</span></div>
+                <a class="btn btn-outline btn-full" href="property.html" target="_blank" rel="noopener">View Property</a>
+              </div>
+            </article>
+
+            <article class="card" data-card data-type="commercial" data-location="westlands" data-title="leasehold" data-status="verified" data-beds="0" data-price="95000000" data-new="20260325">
+              <div class="card-img">
+                <span class="title-badge badge-review">Under Review</span>
+                <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/800x600/?nairobi%20office%20building&sig=24" alt="Westlands commercial parcel" />
+              </div>
+              <div class="card-body">
+                <div class="card-title">Westlands Commercial Parcel</div>
+                <div class="card-price">KES 95,000,000</div>
+                <div class="card-spec"><span>1.1 Acre</span><span>CBD Access</span><span>Westlands</span></div>
+                <a class="btn btn-outline btn-full" href="property.html" target="_blank" rel="noopener">View Property</a>
+              </div>
+            </article>
+
+            <article class="card" data-card data-type="house" data-location="karen" data-title="freehold" data-status="verified" data-beds="5" data-price="210000000" data-new="20260330">
+              <div class="card-img">
+                <span class="title-badge badge-verified">Title Verified</span>
+                <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/800x600/?karen%20house%20exterior&sig=25" alt="Karen estate" />
+              </div>
+              <div class="card-body">
+                <div class="card-title">Karen Estate Residence</div>
+                <div class="card-price">KES 210,000,000</div>
+                <div class="card-spec"><span>5 Bed</span><span>6 Bath</span><span>0.75 Acre</span><span>Karen</span></div>
+                <a class="btn btn-outline btn-full" href="property.html" target="_blank" rel="noopener">View Property</a>
+              </div>
+            </article>
+
+            <article class="card" data-card data-type="land" data-location="kitengela" data-title="freehold" data-status="new" data-beds="0" data-price="3000000" data-new="20260411">
+              <div class="card-img">
+                <span class="title-badge badge-verified">Title Verified</span>
+                <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/800x600/?kenya%20landscape%20plot&sig=26" alt="Kitengela land" />
+              </div>
+              <div class="card-body">
+                <div class="card-title">Kitengela Quarter Acre</div>
+                <div class="card-price">KES 3,000,000</div>
+                <div class="card-spec"><span>0.25 Acre</span><span>Water On Site</span><span>Kitengela</span></div>
+                <a class="btn btn-outline btn-full" href="property.html" target="_blank" rel="noopener">View Property</a>
+              </div>
+            </article>
+
+            <article class="card" data-card data-type="apartment" data-location="kilimani" data-title="leasehold" data-status="reduced" data-beds="2" data-price="14500000" data-new="20260320">
+              <div class="card-img">
+                <span class="title-badge badge-verified">Title Verified</span>
+                <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/800x600/?luxury%20apartment%20nairobi&sig=27" alt="Kilimani apartment" />
+              </div>
+              <div class="card-body">
+                <div class="card-title">Kilimani Terrace Apartment</div>
+                <div class="card-price">KES 14,500,000</div>
+                <div class="card-spec"><span>2 Bed</span><span>2 Bath</span><span>1,420 Sqft</span><span>Kilimani</span></div>
+                <a class="btn btn-outline btn-full" href="property.html" target="_blank" rel="noopener">View Property</a>
+              </div>
+            </article>
+
+            <article class="card" data-card data-type="commercial" data-location="westlands" data-title="leasehold" data-status="verified" data-beds="0" data-price="68000000" data-new="20260318">
+              <div class="card-img">
+                <span class="title-badge badge-verified">Title Verified</span>
+                <img class="lazy-image" loading="lazy" src="https://source.unsplash.com/800x600/?commercial%20property%20nairobi&sig=28" alt="Westlands office space" />
+              </div>
+              <div class="card-body">
+                <div class="card-title">Westlands Office Suite</div>
+                <div class="card-price">KES 68,000,000</div>
+                <div class="card-spec"><span>4,800 Sqft</span><span>CBD Access</span><span>Westlands</span></div>
+                <a class="btn btn-outline btn-full" href="property.html" target="_blank" rel="noopener">View Property</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">ARDHI</div>
+        <p class="text-light">Kenya's most trusted platform for verified residential and commercial property.</p>
+      </div>
+      <div>
+        <div class="section-kicker">Navigate</div>
+        <p><a href="listings.html">Browse Properties</a></p>
+        <p><a href="land.html">Buy Land</a></p>
+        <p><a href="sell.html">Sell / List</a></p>
+        <p><a href="developments.html">Developments</a></p>
+        <p><a href="about.html">About</a></p>
+      </div>
+      <div>
+        <div class="section-kicker">Contact</div>
+        <p>info@ardhikenya.co.ke</p>
+        <p>+254 700 000 000</p>
+        <p>Upperhill, Nairobi</p>
+        <p class="caption">Mon - Sat: 9:00 - 18:00</p>
+      </div>
+      <div>
+        <div class="section-kicker">Legal</div>
+        <p><a href="contact.html">Contact</a></p>
+        <p><a href="#">Privacy</a></p>
+        <p><a href="#">Terms</a></p>
+        <p class="caption">ARDHI Kenya Property - 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="filter-drawer" data-filter-drawer>
+    <div class="filter-panel">
+      <div class="filter-section filter-drawer-header">
+        <h4>Filters</h4>
+        <button class="btn btn-outline btn-small" type="button" data-filter-close>Close</button>
+      </div>
+      <div class="filter-section">
+        <h4>Property Type</h4>
+        <label><input type="checkbox" name="type" value="house" /> Houses</label>
+        <label><input type="checkbox" name="type" value="apartment" /> Apartments</label>
+        <label><input type="checkbox" name="type" value="land" /> Serviced Land</label>
+        <label><input type="checkbox" name="type" value="commercial" /> Commercial</label>
+      </div>
+      <div class="filter-section">
+        <h4>Location</h4>
+        <label><input type="checkbox" name="location" value="karen" /> Karen</label>
+        <label><input type="checkbox" name="location" value="runda" /> Runda</label>
+        <label><input type="checkbox" name="location" value="kilimani" /> Kilimani</label>
+        <label><input type="checkbox" name="location" value="syokimau" /> Syokimau</label>
+        <label><input type="checkbox" name="location" value="westlands" /> Westlands</label>
+        <label><input type="checkbox" name="location" value="kitengela" /> Kitengela</label>
+      </div>
+      <div class="filter-section">
+        <h4>Price (KES)</h4>
+        <label><input type="radio" name="price" value="any" checked /> Any</label>
+        <label><input type="radio" name="price" value="0-5000000" /> Under 5M</label>
+        <label><input type="radio" name="price" value="5000000-20000000" /> 5M - 20M</label>
+        <label><input type="radio" name="price" value="20000000-80000000" /> 20M - 80M</label>
+        <label><input type="radio" name="price" value="80000000-500000000" /> 80M +</label>
+      </div>
+      <div class="filter-section">
+        <h4>Bedrooms</h4>
+        <label><input type="checkbox" name="beds" value="2" /> 2</label>
+        <label><input type="checkbox" name="beds" value="3" /> 3</label>
+        <label><input type="checkbox" name="beds" value="4" /> 4</label>
+        <label><input type="checkbox" name="beds" value="5" /> 5+</label>
+      </div>
+      <div class="filter-section">
+        <h4>Title Type</h4>
+        <label><input type="checkbox" name="title" value="freehold" /> Freehold</label>
+        <label><input type="checkbox" name="title" value="leasehold" /> Leasehold</label>
+      </div>
+      <div class="filter-section">
+        <h4>Listing Status</h4>
+        <label><input type="checkbox" name="status" value="new" /> New</label>
+        <label><input type="checkbox" name="status" value="reduced" /> Price Reduced</label>
+        <label><input type="checkbox" name="status" value="verified" /> Verified</label>
+      </div>
+      <div class="filter-actions">
+        <button class="btn btn-outline btn-full" type="button" data-clear-filters>Clear Filters</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/ard-nav.js"></script>
+  <script src="js/ard-reveal.js"></script>
+  <script src="js/listings.js"></script>
+</body>
+</html>

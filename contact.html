@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Ardhi - Ardhi Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/ard-root.css" />
+  <link rel="stylesheet" href="css/ard-layout.css" />
+  <link rel="stylesheet" href="css/ard-components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body class="is-loading">
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">ARDHI</a>
+      <div class="nav-links">
+        <a href="listings.html">Browse Properties</a>
+        <a href="land.html">Buy Land</a>
+        <a href="sell.html">Sell / List</a>
+        <a href="developments.html">New Developments</a>
+        <a href="about.html">About</a>
+        <div class="nav-cta">
+          <a class="btn btn-primary btn-small" href="listings.html">Search Properties</a>
+        </div>
+      </div>
+      <button class="nav-toggle" data-nav-toggle aria-label="Open menu">Menu</button>
+    </div>
+  </nav>
+
+  <div class="nav-overlay" data-nav-overlay>
+    <ul>
+      <li><a href="listings.html">Browse Properties</a></li>
+      <li><a href="land.html">Buy Land</a></li>
+      <li><a href="sell.html">Sell / List</a></li>
+      <li><a href="developments.html">New Developments</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <header class="page-hero hero-contact">
+    <div class="container hero-content">
+      <h1 class="hero-title">Contact Ardhi</h1>
+      <p class="hero-sub">Speak with a verified property advisor. Every enquiry receives a documented response within 24 hours.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact-form">Get a Callback</a>
+        <a class="btn btn-outline" href="sell.html">List Your Property</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="contact-form" class="section">
+      <div class="container reveal">
+        <h2>Full Contact Form</h2>
+        <form class="form-grid">
+          <div class="form-field">
+            <label for="contactName">Name</label>
+            <input id="contactName" type="text" placeholder="Your name" />
+          </div>
+          <div class="form-field">
+            <label for="contactPhone">Phone</label>
+            <input id="contactPhone" type="tel" placeholder="+254" />
+          </div>
+          <div class="form-field">
+            <label for="contactEmail">Email</label>
+            <input id="contactEmail" type="email" placeholder="you@email.com" />
+          </div>
+          <div class="form-field">
+            <label for="contactSubject">Subject</label>
+            <input id="contactSubject" type="text" placeholder="How can we help" />
+          </div>
+          <div class="form-field">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" placeholder="Tell us what you are looking for"></textarea>
+          </div>
+          <button class="btn btn-primary btn-full" type="submit">Request a Callback</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container reveal">
+        <h2>Location Details</h2>
+        <div class="grid grid-2">
+          <div>
+            <p>Upperhill, Nairobi</p>
+            <p>+254 700 000 000</p>
+            <p>info@ardhikenya.co.ke</p>
+            <p class="caption">Mon - Sat: 9:00 - 18:00</p>
+          </div>
+          <div>
+            <iframe class="map-frame" data-map data-location="Upperhill, Nairobi" title="Ardhi location"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container reveal">
+        <h2>Quick Actions</h2>
+        <div class="hero-actions">
+          <a class="btn btn-whatsapp" href="https://wa.me/254700000000">WhatsApp</a>
+          <a class="btn btn-primary" href="tel:+254700000000">Call Now</a>
+          <a class="btn btn-outline" href="sell.html">List Your Property</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">ARDHI</div>
+        <p class="text-light">Kenya's most trusted platform for verified residential and commercial property.</p>
+      </div>
+      <div>
+        <div class="section-kicker">Navigate</div>
+        <p><a href="listings.html">Browse Properties</a></p>
+        <p><a href="land.html">Buy Land</a></p>
+        <p><a href="sell.html">Sell / List</a></p>
+        <p><a href="developments.html">Developments</a></p>
+        <p><a href="about.html">About</a></p>
+      </div>
+      <div>
+        <div class="section-kicker">Contact</div>
+        <p>info@ardhikenya.co.ke</p>
+        <p>+254 700 000 000</p>
+        <p>Upperhill, Nairobi</p>
+        <p class="caption">Mon - Sat: 9:00 - 18:00</p>
+      </div>
+      <div>
+        <div class="section-kicker">Legal</div>
+        <p><a href="contact.html">Contact</a></p>
+        <p><a href="#">Privacy</a></p>
+        <p><a href="#">Terms</a></p>
+        <p class="caption">ARDHI Kenya Property - 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/ard-nav.js"></script>
+  <script src="js/ard-reveal.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>

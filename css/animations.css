@@ -1,0 +1,31 @@
+/* Animations and reveals */
+body.is-loading {
+  opacity: 0;
+}
+
+body.is-loaded {
+  opacity: 1;
+  transition: opacity 400ms var(--ease-ground);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity var(--t-slow), transform var(--t-slow);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.lazy-image {
+  filter: blur(8px);
+  opacity: 0;
+  transition: filter 500ms var(--ease-ground), opacity 500ms var(--ease-ground);
+}
+
+.lazy-image.is-loaded {
+  filter: blur(0);
+  opacity: 1;
+}
